@@ -1,7 +1,231 @@
 {
-  "generated_at": "2026-12-28T05:55:17.340298+00:00",
-  "article_count": 63,
+  "generated_at": "2026-12-28T16:13:20.923875+00:00",
+  "article_count": 48,
   "articles": [
+    {
+      "title": "DSA's 3-word response to Cuba strike sparks online blowback as conservatives serve up important 'reminder'",
+      "link": "https://www.foxnews.com/politics/dsa-3-word-response-cuba-strike-sparks-online-blowback-conservatives-serve-important-reminder",
+      "summary": "The Democratic Socialists of America posted \"HANDS OFF CUBA!\" after U.S. F-35 jets struck Havana's port, sparking backlash from conservatives online.",
+      "source": "Fox News Politics",
+      "published": "2026-12-28T16:00:45+00:00",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/raul-castro-dsa-protest-split-1.jpg?ve=1&tl=1"
+    },
+    {
+      "title": "OVERNIGHT UNREST: New Arrests and Clashes in Modiin Illit; UTJ Lawmaker Condemns Violence",
+      "link": "https://matzav.com/overnight-unrest-new-arrests-and-clashes-in-modiin-illit-utj-lawmaker-condemns-violence/?utm_source=rss&utm_medium=rss&utm_campaign=overnight-unrest-new-arrests-and-clashes-in-modiin-illit-utj-lawmaker-condemns-violence",
+      "summary": "Tensions in Modiin Illit continued overnight as Israeli security forces encountered disturbances during operations connected to recent attacks on public transportation workers, prompting a United Torah Judaism lawmaker who resides in the city to condemn the violence during a Knes",
+      "source": "Matzav",
+      "published": "2026-12-28T16:00:10+00:00",
+      "image": null
+    },
+    {
+      "title": "How a federal tech rulebook could bring clarity — and ignite a new oversight fight",
+      "link": "https://www.foxnews.com/politics/federal-tech-rulebook-bring-clarity-ignite-new-oversight-fight",
+      "summary": "The White House backs a uniform federal AI framework as states push their own rules, while Brad Carson demands mandatory safety standards and enforcement.",
+      "source": "Fox News Politics",
+      "published": "2026-12-28T16:00:05+00:00",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/03/1200/675/trump-ai-policy-blend.jpg?ve=1&tl=1"
+    },
+    {
+      "title": "PORK BAN PROPOSED: New Israeli Legislation Seeks Nationwide Prohibition on Raising, Importing and Selling Pork",
+      "link": "https://matzav.com/pork-ban-proposed-new-israeli-legislation-seeks-nationwide-prohibition-on-raising-importing-and-selling-pork/?utm_source=rss&utm_medium=rss&utm_campaign=pork-ban-proposed-new-israeli-legislation-seeks-nationwide-prohibition-on-raising-importing-and-selling-pork",
+      "summary": "A new legislative proposal seeking to prohibit the raising, importation and sale of pork throughout Israel could present an unusual political test for Prime Minister Gadi Eisenkot’s government, bringing questions surrounding the Jewish character of the state to the forefront of t",
+      "source": "Matzav",
+      "published": "2026-12-28T15:45:02+00:00",
+      "image": null
+    },
+    {
+      "title": "“A FLAWLESS PERFORMANCE”: Trump Declares Cuba Strikes a Complete Success, Says America Will Not Tolerate Threats in Its Own Hemisphere",
+      "link": "https://matzav.com/a-flawless-performance-trump-declares-cuba-strikes-a-complete-success-says-america-will-not-tolerate-threats-in-its-own-hemisphere/?utm_source=rss&utm_medium=rss&utm_campaign=a-flawless-performance-trump-declares-cuba-strikes-a-complete-success-says-america-will-not-tolerate-threats-in-its-own-hemisphere",
+      "summary": "President Donald Trump announced Monday that the American military operation against Cuba had achieved its objectives, destroying what he described as a direct danger to American national security and sending a message to hostile foreign powers seeking to establish a presence in ",
+      "source": "Matzav",
+      "published": "2026-12-28T15:40:22+00:00",
+      "image": null
+    },
+    {
+      "title": "Ro Khanna condemns Cuba strike, says Democrats 'must' impeach Trump when they take over Congress in January",
+      "link": "https://www.foxnews.com/politics/ro-khanna-condemns-cuba-strike-says-democrats-must-impeach-trump-they-take-congress-january",
+      "summary": "Rep. Ro Khanna says Democrats must impeach Donald Trump after the Cuba strike, citing the Iran war and firings as the House reconvenes on January 3.",
+      "source": "Fox News Politics",
+      "published": "2026-12-28T15:37:54+00:00",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/ro-khanna-december.jpg?ve=1&tl=1"
+    },
+    {
+      "title": "‘THE TIME HAS COME FOR CUBA TO BE FREE AGAIN’: Colombia and Argentina Welcome Trump’s Military Strikes Against Communist Regime",
+      "link": "https://matzav.com/the-time-has-come-for-cuba-to-be-free-again-colombia-and-argentina-welcome-trumps-military-strikes-against-communist-regime/?utm_source=rss&utm_medium=rss&utm_campaign=the-time-has-come-for-cuba-to-be-free-again-colombia-and-argentina-welcome-trumps-military-strikes-against-communist-regime",
+      "summary": "The presidents of Argentina and Colombia enthusiastically endorsed President Donald Trump’s military strikes against Cuba on Monday, breaking with several other Latin American governments and declaring their support for efforts to free the Cuban people from nearly seven decades o",
+      "source": "Matzav",
+      "published": "2026-12-28T15:30:59+00:00",
+      "image": null
+    },
+    {
+      "title": "COALITION CRISIS DEEPENS: Eisenkot’s Deal with Yahadut HaTorah Remains Unsigned as Arrests of Bnei Yeshiva Continue",
+      "link": "https://matzav.com/coalition-crisis-deepens-eisenkots-deal-with-yahadut-hatorah-remains-unsigned-as-arrests-of-bnei-yeshiva-continue/?utm_source=rss&utm_medium=rss&utm_campaign=coalition-crisis-deepens-eisenkots-deal-with-yahadut-hatorah-remains-unsigned-as-arrests-of-bnei-yeshiva-continue",
+      "summary": "Less than three weeks after the establishment of Israeli Prime Minister Gadi Eisenkot’s government, mounting disagreements over the status of bnei hayeshivos are threatening to destabilize the coalition, with a supplementary agreement between Yahadut HaTorah and Eisenkot’s Yashar",
+      "source": "Matzav",
+      "published": "2026-12-28T15:15:39+00:00",
+      "image": null
+    },
+    {
+      "title": "WATCH LIVE: President Trump Speaks After U.S. Launches Strikes On Cuba Overnight",
+      "link": "https://matzav.com/watch-live-president-trump-speaks-after-u-s-launches-strikes-on-cuba-overnight/?utm_source=rss&utm_medium=rss&utm_campaign=watch-live-president-trump-speaks-after-u-s-launches-strikes-on-cuba-overnight",
+      "summary": "President Trump is speaking after the U.S. launched airstrikes against Cuba early Monday, following weeks of anticipated action from the Trump administration. WATCH: {Matzav.com}",
+      "source": "Matzav",
+      "published": "2026-12-28T15:10:58+00:00",
+      "image": null
+    },
+    {
+      "title": "ASRA NOMANI: Minutes after US strikes on Havana, DSA, Singham-funded network activate 'Hands Off Cuba' protest",
+      "link": "https://www.foxnews.com/politics/us-strikes-havana-dsa-singham-funded-network-activate-hands-off-cuba-protest",
+      "summary": "Minutes after U.S. F-35 jets struck the Port of Havana, the DSA posted \"HANDS OFF CUBA!\" as socialist groups rushed to mobilize protests in a dozen cities.",
+      "source": "Fox News Politics",
+      "published": "2026-12-28T15:09:48+00:00",
+      "image": null
+    },
+    {
+      "title": "MARCO RUBIO’S PERSONAL MISSION: Son of Cuban Immigrants Takes Center Stage in Trump Administration’s Confrontation With Communist Regime",
+      "link": "https://matzav.com/marco-rubios-personal-mission-son-of-cuban-immigrants-takes-center-stage-in-trump-administrations-confrontation-with-communist-regime/?utm_source=rss&utm_medium=rss&utm_campaign=marco-rubios-personal-mission-son-of-cuban-immigrants-takes-center-stage-in-trump-administrations-confrontation-with-communist-regime",
+      "summary": "For Secretary of State Marco Rubio, the American confrontation with Cuba carries a significance that extends well beyond the responsibilities of his position as the nation’s chief diplomat. The son of Cuban immigrants, Rubio has spent much of his political career advocating for a",
+      "source": "Matzav",
+      "published": "2026-12-28T15:00:46+00:00",
+      "image": null
+    },
+    {
+      "title": "Trump hails 'flawless performance' in Cuba military operation, warns Havana against 'foolish' retaliation",
+      "link": "https://www.foxnews.com/politics/trump-hails-flawless-performance-cuba-military-operation-warns-havana-foolish-retaliation",
+      "summary": "",
+      "source": "Fox News Politics",
+      "published": "2026-12-28T15:00:22+00:00",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/trump4.jpg?ve=1&tl=1"
+    },
+    {
+      "title": "DIPLOMATIC RUPTURE: Cuba Severs Relations With United States, Orders American Diplomats to Leave Following Trump’s Military Strikes",
+      "link": "https://matzav.com/diplomatic-rupture-cuba-severs-relations-with-united-states-orders-american-diplomats-to-leave-following-trumps-military-strikes/?utm_source=rss&utm_medium=rss&utm_campaign=diplomatic-rupture-cuba-severs-relations-with-united-states-orders-american-diplomats-to-leave-following-trumps-military-strikes",
+      "summary": "Cuba announced Monday that it was severing diplomatic relations with the United States and expelling American diplomats from the island, hours after President Donald Trump ordered military strikes against Cuban military installations in Havana. The announcement, delivered by Cuba",
+      "source": "Matzav",
+      "published": "2026-12-28T14:50:53+00:00",
+      "image": null
+    },
+    {
+      "title": "CUBANS CELEBRATE AS DEMOCRATS CONDEMN: Trump’s Strikes Ignite Hopes of Freedom After Nearly Seven Decades of Communist Repression",
+      "link": "https://matzav.com/cubans-celebrate-as-democrats-condemn-trumps-strikes-ignite-hopes-of-freedom-after-nearly-seven-decades-of-communist-repression/?utm_source=rss&utm_medium=rss&utm_campaign=cubans-celebrate-as-democrats-condemn-trumps-strikes-ignite-hopes-of-freedom-after-nearly-seven-decades-of-communist-repression",
+      "summary": "While Democratic lawmakers in Washington rushed to condemn President Donald Trump’s military strikes against Cuba on Monday, a markedly different reaction emerged among Cuban exiles and members of the Cuban opposition, many of whom expressed hope that the American operation could",
+      "source": "Matzav",
+      "published": "2026-12-28T14:40:28+00:00",
+      "image": null
+    },
+    {
+      "title": "IRANIAN MEDDLING EXPOSED: Israeli Police Reveal Tehran Is Fueling Domestic Unrest, Find No Connection to Hilltop Youth",
+      "link": "https://matzav.com/iranian-meddling-exposed-israeli-police-reveal-tehran-is-fueling-domestic-unrest-find-no-connection-to-hilltop-youth/?utm_source=rss&utm_medium=rss&utm_campaign=iranian-meddling-exposed-israeli-police-reveal-tehran-is-fueling-domestic-unrest-find-no-connection-to-hilltop-youth",
+      "summary": "Israeli security officials have identified significant Iranian involvement in efforts to inflame domestic tensions surrounding the ongoing anti-government demonstrations, according to findings presented Sunday evening at a closed-door security meeting chaired by Prime Minister Ga",
+      "source": "Matzav",
+      "published": "2026-12-28T14:30:58+00:00",
+      "image": null
+    },
+    {
+      "title": "AMERICA STRIKES CUBA: Trump Announces Destruction of Military Facilities in Havana, Warns Communist Regime Against Retaliation",
+      "link": "https://matzav.com/america-strikes-cuba-trump-announces-destruction-of-military-facilities-in-havana-warns-communist-regime-against-retaliation/?utm_source=rss&utm_medium=rss&utm_campaign=america-strikes-cuba-trump-announces-destruction-of-military-facilities-in-havana-warns-communist-regime-against-retaliation",
+      "summary": "The United States launched military strikes against Cuba early Monday morning, targeting a military installation and naval shipyard in Havana in a dramatic escalation of President Donald Trump’s months-long pressure campaign against the island’s communist government. Trump announ",
+      "source": "Matzav",
+      "published": "2026-12-28T14:15:13+00:00",
+      "image": null
+    },
+    {
+      "title": "Rav Moshe Hillel Hirsch’s Powerful Appeal and Rare Bracha",
+      "link": "https://matzav.com/rav-moshe-hillel-hirschs-powerful-appeal-and-rare-bracha-7/?utm_source=rss&utm_medium=rss&utm_campaign=rav-moshe-hillel-hirschs-powerful-appeal-and-rare-bracha-7",
+      "summary": "In a rare initiative, Rav Moshe Hillel Hirsch Shlit”a is extending a powerful bracha to those who help Vaad HaRabbanim support 150 impoverished orphaned chassanim and kallos. With a donation of $600, receive a special coin of protection, accompanied by his bracha for protection f",
+      "source": "Matzav",
+      "published": "2026-12-28T14:00:26+00:00",
+      "image": null
+    },
+    {
+      "title": "TRUMP TARGETS SOMALI CASH FLOW: President Announces Plan to Ban Money Transfers to Somalia Amid Welfare Fraud Allegations",
+      "link": "https://matzav.com/trump-targets-somali-cash-flow-president-announces-plan-to-ban-money-transfers-to-somalia-amid-welfare-fraud-allegations/?utm_source=rss&utm_medium=rss&utm_campaign=trump-targets-somali-cash-flow-president-announces-plan-to-ban-money-transfers-to-somalia-amid-welfare-fraud-allegations",
+      "summary": "President Donald Trump announced Sunday that his administration will move to prohibit money transfers from the United States to Somalia, citing allegations of widespread welfare fraud and concerns that American taxpayer dollars are ultimately reaching terrorist organizations over",
+      "source": "Matzav",
+      "published": "2026-12-28T13:45:33+00:00",
+      "image": null
+    },
+    {
+      "title": "‘NETANYAHU’S INTIFADA’: International Media Places Netanyahu at Center of Israel’s Right-Wing Protest Movement",
+      "link": "https://matzav.com/netanyahus-intifada-international-media-places-netanyahu-at-center-of-israels-right-wing-protest-movement/?utm_source=rss&utm_medium=rss&utm_campaign=netanyahus-intifada-international-media-places-netanyahu-at-center-of-israels-right-wing-protest-movement",
+      "summary": "The massive right-wing demonstration held in Tel Aviv on Motzoei Shabbos attracted widespread international media attention, with several of the world’s leading news organizations portraying the escalating protests against Prime Minister Gadi Eisenkot’s government as a campaign p",
+      "source": "Matzav",
+      "published": "2026-12-28T13:30:19+00:00",
+      "image": null
+    },
+    {
+      "title": "‘I TRUST PRESIDENT TRUMP’: Putin Touts Personal ‘Chemistry’ With Trump, Expresses Hope for Diplomatic Breakthroughs",
+      "link": "https://matzav.com/i-trust-president-trump-putin-touts-personal-chemistry-with-trump-expresses-hope-for-diplomatic-breakthroughs/?utm_source=rss&utm_medium=rss&utm_campaign=i-trust-president-trump-putin-touts-personal-chemistry-with-trump-expresses-hope-for-diplomatic-breakthroughs",
+      "summary": "Russian President Vladimir Putin spoke warmly Sunday about his relationship with President Donald Trump, expressing optimism that their “joint work” could ultimately resolve longstanding disputes between Washington and Moscow and produce “positive expected results.” “We have a ce",
+      "source": "Matzav",
+      "published": "2026-12-28T13:15:10+00:00",
+      "image": null
+    },
+    {
+      "title": "Key 2026 White House moments: Staff shake-ups, foreign policy reset and crushing midterms mark whirlwind year",
+      "link": "https://www.foxnews.com/politics/key-2026-white-house-moments-staff-shakeups-foreign-policy-reset-crushing-midterms-mark-whirlwind-year",
+      "summary": "President Donald Trump's sixth year brought the Iran War, Kristi Noem's DHS firing and crushing GOP midterm losses.",
+      "source": "Fox News Politics",
+      "published": "2026-12-28T13:00:12+00:00",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/07/1200/675/trump-thumbs-up.jpg?ve=1&tl=1"
+    },
+    {
+      "title": "‘OVERTHROW THE REGIME’: Pompeo Says Removing Cuba’s Communist Government Would Benefit Both Nations",
+      "link": "https://matzav.com/overthrow-the-regime-pompeo-says-removing-cubas-communist-government-would-benefit-both-nations/?utm_source=rss&utm_medium=rss&utm_campaign=overthrow-the-regime-pompeo-says-removing-cubas-communist-government-would-benefit-both-nations",
+      "summary": "Former Secretary of State Mike Pompeo voiced support Sunday for bringing an end to communist rule in Cuba, saying that the removal of the regime would deliver an “enormous benefit” to both the United States and the Cuban people, as speculation intensifies over possible American m",
+      "source": "Matzav",
+      "published": "2026-12-28T12:45:43+00:00",
+      "image": null
+    },
+    {
+      "title": "World governments react to Trump's Cuba strikes with skepticism, urge no further escalation",
+      "link": "https://www.foxnews.com/politics/world-governments-react-trumps-cuba-strikes-skepticism-urge-no-further-escalation",
+      "summary": "China and Russia condemn Donald Trump's strikes on Cuban military installations as illegal aggression, while Germany demands the U.S. explain the threat.",
+      "source": "Fox News Politics",
+      "published": "2026-12-28T12:44:11+00:00",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/president-donald-trump-december-12-2026.png?ve=1&tl=1"
+    },
+    {
+      "title": "‘ENOUGH IS ENOUGH’: Bernie Sanders Demands Immediate AI Regulation, Warns of Potential Catastrophe for Humanity",
+      "link": "https://matzav.com/enough-is-enough-bernie-sanders-demands-immediate-ai-regulation-warns-of-potential-catastrophe-for-humanity/?utm_source=rss&utm_medium=rss&utm_campaign=enough-is-enough-bernie-sanders-demands-immediate-ai-regulation-warns-of-potential-catastrophe-for-humanity",
+      "summary": "[Video below.] Sen. Bernie Sanders (I-Vt.) on Sunday demanded immediate congressional intervention to rein in the artificial intelligence industry, warning that Washington cannot afford to delay establishing safeguards against the potentially devastating consequences of unchecked",
+      "source": "Matzav",
+      "published": "2026-12-28T12:15:10+00:00",
+      "image": null
+    },
+    {
+      "title": "Wigs and dresses, 'phantom' day cares and bogus placental bandages: 2026's wildest fraud schemes",
+      "link": "https://www.foxnews.com/politics/wigs-dresses-phantom-day-cares-bogus-placental-bandages-2026s-wildest-fraud-schemes",
+      "summary": "The White House Task Force to Eliminate Fraud exposed 2026's biggest schemes, from a $730M healthcare fraud to a $906M wound-care billing case.",
+      "source": "Fox News Politics",
+      "published": "2026-12-28T11:00:26+00:00",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/02/1200/675/jd-vance-oz.jpg?ve=1&tl=1"
+    },
+    {
+      "title": "Trump’s Cuba strike draws battle lines between anti-regime lawmakers and growing number of Democrats",
+      "link": "https://www.foxnews.com/politics/trumps-cuba-strike-draws-battle-lines-between-anti-regime-lawmakers-growing-number-democrats",
+      "summary": "President Donald Trump ordered a strike on Cuba's Havana drone program as Rep. Gimenez cheered it and Sen. Ruben Gallego fumed over a \"stupid war.\"",
+      "source": "Fox News Politics",
+      "published": "2026-12-28T11:00:12+00:00",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/trump-hegseth-july-2026.png?ve=1&tl=1"
+    },
+    {
+      "title": "Listen: The Daily “Bitachon 4 Life” Burst of Inspiration on Matzav.com: How Will I Be Saved?",
+      "link": "https://matzav.com/listen-the-daily-bitachon-4-life-burst-of-inspiration-on-matzav-com-how-will-i-be-saved/?utm_source=rss&utm_medium=rss&utm_campaign=listen-the-daily-bitachon-4-life-burst-of-inspiration-on-matzav-com-how-will-i-be-saved",
+      "summary": "LISTEN: ​​For more info, email bitachon4life@gmail.com.",
+      "source": "Matzav",
+      "published": "2026-12-28T10:15:01+00:00",
+      "image": null
+    },
+    {
+      "title": "Listen: The Daily Tefila4Life Shiur On Matzav.com: What Did We See?",
+      "link": "https://matzav.com/listen-the-daily-tefila4life-shiur-on-matzav-com-what-did-we-see/?utm_source=rss&utm_medium=rss&utm_campaign=listen-the-daily-tefila4life-shiur-on-matzav-com-what-did-we-see",
+      "summary": "LISTEN:",
+      "source": "Matzav",
+      "published": "2026-12-28T09:15:15+00:00",
+      "image": null
+    },
     {
       "title": "A MEETING OF TWO WORLDS: Rav Shimon Galai Visits Chabad of Princeton, Lauds Worldwide Work of Shluchim",
       "link": "https://matzav.com/a-meeting-of-two-worlds-rav-shimon-galai-visits-chabad-of-princeton-lauds-worldwide-work-of-shluchim/?utm_source=rss&utm_medium=rss&utm_campaign=a-meeting-of-two-worlds-rav-shimon-galai-visits-chabad-of-princeton-lauds-worldwide-work-of-shluchim",
@@ -9,70 +233,6 @@
       "source": "Matzav",
       "published": "2026-12-28T04:45:19+00:00",
       "image": "https://matzav.com/wp-content/uploads/2026/12/galei-1.jpg"
-    },
-    {
-      "title": "THE DANGERS OF HITCHHIKING: Rav Avrohom Yosef Explains Why He Refuses to Pick Up Bochurim Leaving Bnei Brak",
-      "link": "https://matzav.com/the-dangers-of-hitchhiking-rav-avrohom-yosef-explains-why-he-refuses-to-pick-up-bochurim-leaving-bnei-brak/?utm_source=rss&utm_medium=rss&utm_campaign=the-dangers-of-hitchhiking-rav-avrohom-yosef-explains-why-he-refuses-to-pick-up-bochurim-leaving-bnei-brak",
-      "summary": "Rav Avrohom Yosef has voiced strong opposition to the practice of yeshiva bochurim hitchhiking, warning that young bnei Torah who accept rides from unfamiliar drivers may expose themselves not only to physical dangers, but also to detrimental spiritual influences. “Let them trave",
-      "source": "Matzav",
-      "published": "2026-12-28T04:15:57+00:00",
-      "image": null
-    },
-    {
-      "title": "UNUSUAL TRAFFIC STOP: Yeshiva Bochur Hands Police Music Player Instead of Phone, Avoids Detention",
-      "link": "https://matzav.com/unusual-traffic-stop-yeshiva-bochur-hands-police-music-player-instead-of-phone-avoids-detention/?utm_source=rss&utm_medium=rss&utm_campaign=unusual-traffic-stop-yeshiva-bochur-hands-police-music-player-instead-of-phone-avoids-detention",
-      "summary": "An unusual incident unfolded in Rishon Letzion early Tuesday morning when a yeshiva bochur stopped by traffic police avoided being taken into custody following the rapid arrival of numerous fellow bnei Torah. The incident occurred at approximately 5 a.m. near the intersection of ",
-      "source": "Matzav",
-      "published": "2026-12-28T03:45:03+00:00",
-      "image": null
-    },
-    {
-      "title": "ONE MILLION OLIM: Israel Unveils Ambitious Plan to Bring Jews and Returning Israelis Home by 2036",
-      "link": "https://matzav.com/one-million-olim-israel-unveils-ambitious-plan-to-bring-jews-and-returning-israelis-home-by-2036/?utm_source=rss&utm_medium=rss&utm_campaign=one-million-olim-israel-unveils-ambitious-plan-to-bring-jews-and-returning-israelis-home-by-2036",
-      "summary": "The Israeli Cabinet on Sunday approved the establishment of a special ministerial committee charged with pursuing an ambitious national objective: bringing one million new olim and returning Israeli residents to the country over the next decade. The committee was proposed by Aliy",
-      "source": "Matzav",
-      "published": "2026-12-28T03:30:44+00:00",
-      "image": null
-    },
-    {
-      "title": "SUSPECTS CAPTURED: Two Modiin Illit Residents Arrested in Eilat Over Assault on Arab Bus Driver",
-      "link": "https://matzav.com/suspects-captured-two-modiin-illit-residents-arrested-in-eilat-over-assault-on-arab-bus-driver/?utm_source=rss&utm_medium=rss&utm_campaign=suspects-captured-two-modiin-illit-residents-arrested-in-eilat-over-assault-on-arab-bus-driver",
-      "summary": "Israeli police arrested two young men in Eilat on Sunday in connection with the violent assault of an Arab bus driver at the Modiin Illit public transportation terminal on Motzoei Shabbos. The suspects, both residents of Modiin Illit in their twenties, allegedly fled to southern ",
-      "source": "Matzav",
-      "published": "2026-12-28T03:15:26+00:00",
-      "image": null
-    },
-    {
-      "title": "REVOLT WITHIN THE RANKS? Hundreds of Israeli Police Officers Reportedly Threaten Not to Report for Right-Wing Protests",
-      "link": "https://matzav.com/revolt-within-the-ranks-hundreds-of-israeli-police-officers-reportedly-threaten-not-to-report-for-right-wing-protests/?utm_source=rss&utm_medium=rss&utm_campaign=revolt-within-the-ranks-hundreds-of-israeli-police-officers-reportedly-threaten-not-to-report-for-right-wing-protests",
-      "summary": "Growing dissatisfaction within the Israel Police over the treatment of right-wing demonstrators is reportedly threatening to develop into a serious internal crisis, with hundreds of officers said to be considering not reporting for duty at next week’s anti-government protests. Ac",
-      "source": "Matzav",
-      "published": "2026-12-28T02:45:52+00:00",
-      "image": null
-    },
-    {
-      "title": "AI’S CHERNOBYL MOMENT? “Godfather of AI” Warns of Potential Catastrophe in 2027",
-      "link": "https://matzav.com/ais-chernobyl-moment-godfather-of-ai-warns-of-potential-catastrophe-in-2027/?utm_source=rss&utm_medium=rss&utm_campaign=ais-chernobyl-moment-godfather-of-ai-warns-of-potential-catastrophe-in-2027",
-      "summary": "One of the scientists credited with laying the foundations of modern artificial intelligence has issued an alarming warning for the coming year, cautioning that the rapidly advancing technology could trigger a disaster comparable in significance to the 1986 Chernobyl nuclear cata",
-      "source": "Matzav",
-      "published": "2026-12-28T02:15:38+00:00",
-      "image": null
-    },
-    {
-      "title": "KASHRUS APPROVAL SUSPENDED: Kosher Australia Removes Australian-Made Coca-Cola From Approved List",
-      "link": "https://matzav.com/kashrus-approval-suspended-kosher-australia-removes-australian-made-coca-cola-from-approved-list/?utm_source=rss&utm_medium=rss&utm_campaign=kashrus-approval-suspended-kosher-australia-removes-australian-made-coca-cola-from-approved-list",
-      "summary": "Kosher Australia has suspended its approval of Coca-Cola products manufactured in Australia until further notice, after repeated attempts to obtain information from the beverage manufacturer went unanswered. The kashrus agency emphasized that its decision was not prompted by the ",
-      "source": "Matzav",
-      "published": "2026-12-28T02:00:26+00:00",
-      "image": null
-    },
-    {
-      "title": "GOVERNMENT TARGETS PROTESTS: Ministers Allege Organized Effort Behind Unrest, Golan Warns of “Difficult Battle”",
-      "link": "https://matzav.com/government-targets-protests-ministers-allege-organized-effort-behind-unrest-golan-warns-of-difficult-battle/?utm_source=rss&utm_medium=rss&utm_campaign=government-targets-protests-ministers-allege-organized-effort-behind-unrest-golan-warns-of-difficult-battle",
-      "summary": "Senior officials in Israel’s security establishment are examining allegations that extremist groups operating in Yehudah and Shomron have infiltrated demonstrations against the Eisenkot government and are using the protests as cover for organized violent activity. According to a ",
-      "source": "Matzav",
-      "published": "2026-12-28T01:45:57+00:00",
-      "image": null
     },
     {
       "title": "After-Christmas wish list: Democrats weigh their most consequential Senate move",
@@ -83,172 +243,12 @@
       "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/chuck-schumer-senate-democratic-caucus-press-conference-fox-news_-scaled.jpg?ve=1&tl=1"
     },
     {
-      "title": "TRUMP GAVE THE GREEN LIGHT: President Reveals He Approved Hezbollah Chief’s Elimination, Warns Iran Against Escalation",
-      "link": "https://matzav.com/trump-gave-the-green-light-president-reveals-he-approved-hezbollah-chiefs-elimination-warns-iran-against-escalation/?utm_source=rss&utm_medium=rss&utm_campaign=trump-gave-the-green-light-president-reveals-he-approved-hezbollah-chiefs-elimination-warns-iran-against-escalation",
-      "summary": "President Donald Trump revealed Sunday that Israel had informed him in advance of its operation to eliminate Hezbollah’s chief of staff, confirming that he had given his approval and welcomed the outcome. Speaking with Fox News correspondent Trey Yingst, Trump expressed satisfact",
-      "source": "Matzav",
-      "published": "2026-12-28T01:30:31+00:00",
-      "image": null
-    },
-    {
-      "title": "PONEVEZH LEGAL BATTLE INTENSIFIES: Yeshiva Administration Demands Rejection of Rav Markowitz’s 2.5 Million Shekel Payment Extension",
-      "link": "https://matzav.com/ponevezh-legal-battle-intensifies-yeshiva-administration-demands-rejection-of-rav-markowitzs-2-5-million-shekel-payment-extension/?utm_source=rss&utm_medium=rss&utm_campaign=ponevezh-legal-battle-intensifies-yeshiva-administration-demands-rejection-of-rav-markowitzs-2-5-million-shekel-payment-extension",
-      "summary": "The administration of Yeshivas Ponevezh in Bnei Brak, headed by its president, Rav Eliezer Kahaneman, filed a sharply worded response with Israel’s Supreme Court on Sunday, demanding that a request by Rav Shmuel Markowitz and the Mesores HaTorah association for additional time to",
-      "source": "Matzav",
-      "published": "2026-12-28T01:15:21+00:00",
-      "image": null
-    },
-    {
-      "title": "Pedestrian Seriously Injured As Three Accidents Hit Lakewood Within An Hour [PHOTOS]",
-      "link": "https://thelakewoodscoop.com/news/pedestrian-seriously-injured-as-three-accidents-hit-lakewood-within-an-hour-photos/",
-      "summary": "A pedestrian was struck and seriously injured this evening on Route 9 North, just north of Kennedy Boulevard, one of three accidents in Lakewood within the span of an hour. Hatzolah, together with paramedics, is transporting the pedestrian to Jersey Shore University Medical Cente",
-      "source": "The Lakewood Scoop",
-      "published": "2026-12-28T01:07:36+00:00",
-      "image": null
-    },
-    {
-      "title": "Watch Live 9:00 PM: Let’s Get Real: What If Everything We Were Taught About Self-Esteem Is Wrong? | Rabbi Moshe Don Kestenbaum",
-      "link": "https://thelakewoodscoop.com/news/watch-live-900-pm-lets-get-real-what-if-everything-we-were-taught-about-self-esteem-is-wrong-rabbi-moshe-don-kestenbaum/",
-      "summary": "To join via Zoom:https://us02web.zoom.us/j/645572066 By phone: 929-205-6099Meeting ID: 645 572 066",
-      "source": "The Lakewood Scoop",
-      "published": "2026-12-28T01:05:39+00:00",
-      "image": null
-    },
-    {
-      "title": "BUDGET DEADLINE: Eisenkot Seeks Two-Year Budget by Erev Pesach, but Draft Law Stands in the Way",
-      "link": "https://matzav.com/budget-deadline-eisenkot-seeks-two-year-budget-by-erev-pesach-but-draft-law-stands-in-the-way/?utm_source=rss&utm_medium=rss&utm_campaign=budget-deadline-eisenkot-seeks-two-year-budget-by-erev-pesach-but-draft-law-stands-in-the-way",
-      "summary": "Israeli Prime Minister Gadi Eisenkot has decided to pursue the simultaneous passage of the state budgets for 2027 and 2028, setting Erev Pesach as the target for securing Knesset approval. Under the coalition agreement with United Torah Judaism, however, the government must first",
-      "source": "Matzav",
-      "published": "2026-12-28T00:45:58+00:00",
-      "image": null
-    },
-    {
-      "title": "ROV SUMMONED: Police to Question 85-Year-Old Haifa Rov Over “Din Rodef” Letter",
-      "link": "https://matzav.com/rov-summoned-police-to-question-85-year-old-haifa-rov-over-din-rodef-letter/?utm_source=rss&utm_medium=rss&utm_campaign=rov-summoned-police-to-question-85-year-old-haifa-rov-over-din-rodef-letter",
-      "summary": "Israeli police have summoned Rav Gedalyahu Axelrod, a prominent 85-year-old Chabad rov and veteran dayan in Haifa, for questioning under caution over a letter he published opposing the establishment of a government dependent on Arab political parties. The investigation, first rep",
-      "source": "Matzav",
-      "published": "2026-12-28T00:15:00+00:00",
-      "image": null
-    },
-    {
-      "title": "Opinion: Something Has To Change On Lakewood’s Roads – And Fast",
-      "link": "https://thelakewoodscoop.com/news/opinion-something-has-to-change-on-lakewoods-roads-and-fast/",
-      "summary": "Something has to change. Fast. Just last night, multiple accidents in Lakewood left people seriously injured. In one crash on New Hampshire Avenue, three people were hurt, one had to be extricated, and the community was asked to daven for a man in very serious condition. His wife",
-      "source": "The Lakewood Scoop",
-      "published": "2026-12-28T00:07:05+00:00",
-      "image": null
-    },
-    {
-      "title": "THE WARNING CAME FIRST: Six Rabbanim Sounded Alarm Over Overseas Shechitah Weeks Before Argentina Kashrus Scandal",
-      "link": "https://matzav.com/the-warning-came-first-six-rabbanim-sounded-alarm-over-overseas-shechitah-weeks-before-argentina-kashrus-scandal/?utm_source=rss&utm_medium=rss&utm_campaign=the-warning-came-first-six-rabbanim-sounded-alarm-over-overseas-shechitah-weeks-before-argentina-kashrus-scandal",
-      "summary": "Nearly three weeks before the mysterious petirah of Rav Shilo Cohen z”l in Argentina, six members of Israel’s Chief Rabbinate Council had already sounded a disturbing warning about inadequate oversight of overseas shechitah, demanding sweeping changes to the system responsible fo",
-      "source": "Matzav",
-      "published": "2026-12-27T23:45:19+00:00",
-      "image": null
-    },
-    {
-      "title": "“I TRUST TRUMP”: Putin Touts Personal Chemistry With U.S. President as War in Ukraine Rages On",
-      "link": "https://matzav.com/i-trust-trump-putin-touts-personal-chemistry-with-u-s-president-as-war-in-ukraine-rages-on/?utm_source=rss&utm_medium=rss&utm_campaign=i-trust-trump-putin-touts-personal-chemistry-with-u-s-president-as-war-in-ukraine-rages-on",
-      "summary": "Russian President Vladimir Putin spoke warmly of his relationship with President Donald Trump on Sunday, asserting that the two leaders have developed a special rapport amid Washington’s ongoing efforts to bring the nearly five-year war in Ukraine to an end. “There is a certain c",
-      "source": "Matzav",
-      "published": "2026-12-27T23:30:08+00:00",
-      "image": null
-    },
-    {
-      "title": "ONE VOTE AWAY: Smotrich Calls for Immediate Ouster of Eisenkot Government, Warns of Another Disengagement",
-      "link": "https://matzav.com/one-vote-away-smotrich-calls-for-immediate-ouster-of-eisenkot-government-warns-of-another-disengagement/?utm_source=rss&utm_medium=rss&utm_campaign=one-vote-away-smotrich-calls-for-immediate-ouster-of-eisenkot-government-warns-of-another-disengagement",
-      "summary": "Religious Zionism chairman Bezalel Smotrich called on Sunday for the immediate removal of Prime Minister Gadi Eisenkot’s government, arguing that a single Knesset vote could pave the way for the establishment of a national unity government without sending Israelis back to the pol",
-      "source": "Matzav",
-      "published": "2026-12-27T23:15:08+00:00",
-      "image": null
-    },
-    {
-      "title": "The Anxiety Spectrum Ruler | Dina Waxman, LCSW-R",
-      "link": "https://thelakewoodscoop.com/news/the-anxiety-spectrum-ruler-dina-waxman-lcsw-r/",
-      "summary": "Hashem gave us the gift of fear to protect us from danger. Without it, we would walk into traffic without a second thought. However, too much fear can be crippling. So how do we utilize this gift without allowing it to develop into anxiety? Over the course of my more than 20 year",
-      "source": "The Lakewood Scoop",
-      "published": "2026-12-27T23:01:19+00:00",
-      "image": null
-    },
-    {
-      "title": "CRACKS IN THE RIGHT-WING BLOC? Deri Reportedly Criticizes Netanyahu in Private Conversations; Shas Issues Vehement Denial",
-      "link": "https://matzav.com/cracks-in-the-right-wing-bloc-deri-reportedly-criticizes-netanyahu-in-private-conversations-shas-issues-vehement-denial/?utm_source=rss&utm_medium=rss&utm_campaign=cracks-in-the-right-wing-bloc-deri-reportedly-criticizes-netanyahu-in-private-conversations-shas-issues-vehement-denial",
-      "summary": "Shas chairman Aryeh Deri reportedly aired unusually harsh criticism of opposition leader Binyomin Netanyahu in private conversations, suggesting that Netanyahu’s personal predicament is driving his efforts to mobilize anti-government demonstrations. Deri’s office categorically re",
-      "source": "Matzav",
-      "published": "2026-12-27T22:45:35+00:00",
-      "image": null
-    },
-    {
-      "title": "Letter: Who’s Paying for the Day Camp Arms Race?",
-      "link": "https://thelakewoodscoop.com/news/letter-whos-paying-for-the-day-camp-arms-race/",
-      "summary": "Give me a choice between a fifth big trip and a counselor who notices when a kid is standing off to the side. I’ll take the counselor. That was my takeaway from the back-and-forth last week. A former camp director in the comments made a fair point: if the camps with the splashies",
-      "source": "The Lakewood Scoop",
-      "published": "2026-12-27T22:19:48+00:00",
-      "image": null
-    },
-    {
-      "title": "SHIN BET TO GET INVOLVED? Eisenkot Government Moves to Classify Anti-Arab Violence as “Jewish Terrorism”",
-      "link": "https://matzav.com/shin-bet-to-get-involved-eisenkot-government-moves-to-classify-anti-arab-violence-as-jewish-terrorism/?utm_source=rss&utm_medium=rss&utm_campaign=shin-bet-to-get-involved-eisenkot-government-moves-to-classify-anti-arab-violence-as-jewish-terrorism",
-      "summary": "Senior members of Israel’s government are reportedly preparing to characterize the recent wave of violence targeting Arab citizens as “Jewish terrorism,” potentially expanding the involvement of the Shin Bet in monitoring and investigating extremist activity within Israel. Accord",
-      "source": "Matzav",
-      "published": "2026-12-27T22:15:37+00:00",
-      "image": null
-    },
-    {
-      "title": "VIDEO: Surveillance Footage From Inside American Dream Mall Captures Shooting",
-      "link": "https://thelakewoodscoop.com/news/video-surveillance-footage-from-inside-american-dream-mall-captures-shooting/",
-      "summary": "Surveillance video obtained by TLS shows the scene inside the American Dream Mall during last night’s shooting. State Police say three men were together near JD Sports on the lower level C Hub when one of them pulled a gun and fired at least one round at around 7:30 PM. No injuri",
-      "source": "The Lakewood Scoop",
-      "published": "2026-12-27T22:12:38+00:00",
-      "image": null
-    },
-    {
-      "title": "A Fellow Yid Is Fighting Cancer Under Unimaginable Conditions",
-      "link": "https://matzav.com/a-fellow-yid-is-fighting-cancer-under-unimaginable-conditions-2/?utm_source=rss&utm_medium=rss&utm_campaign=a-fellow-yid-is-fighting-cancer-under-unimaginable-conditions-2",
-      "summary": "Confined to a wheelchair and living in a storage room, a fellow Yid battling cancer has no family or financial resources to rely on.",
-      "source": "Matzav",
-      "published": "2026-12-27T22:05:49+00:00",
-      "image": null
-    },
-    {
-      "title": "TRAGEDY: Yeshiva Bochur Yoel Yitzchok Por z”l Killed in Accident on His Way to Yeshiva",
-      "link": "https://matzav.com/tragedy-yeshiva-bochur-yoel-yitzchok-por-zl-killed-in-accident-on-his-way-to-yeshiva/?utm_source=rss&utm_medium=rss&utm_campaign=tragedy-yeshiva-bochur-yoel-yitzchok-por-zl-killed-in-accident-on-his-way-to-yeshiva",
-      "summary": "A devastating tragedy struck the chareidi community of Ashdod on Sunday with the news of the tragic passing of the bochur Yoel Yitzchok Por z”l, who was killed in a motorcycle accident near Yerushalayim while traveling to his yeshiva in the Ramot neighborhood. He was in his 23rd ",
-      "source": "Matzav",
-      "published": "2026-12-27T21:45:21+00:00",
-      "image": null
-    },
-    {
       "title": "Trump says US has 'chance to free Cuba' as he warns Iran is 'treading on very dangerous territory'",
       "link": "https://www.foxnews.com/politics/trump-says-us-has-chance-free-cuba-he-warns-iran-treading-very-dangerous-territory",
       "summary": "President Trump says the U.S. has a chance to “free Cuba.\" He also warns Iran is “overplaying\" its hand and says he supported an Israeli strike on a top Hezbollah commander.",
       "source": "Fox News Politics",
       "published": "2026-12-27T21:37:04+00:00",
       "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/07/931/523/trump_camp_david_july_2026.jpg?ve=1&tl=1"
-    },
-    {
-      "title": "3 Hospitalized After Accident on Hope Chapel In Lakewood [PHOTOS]",
-      "link": "https://thelakewoodscoop.com/news/3-hospitalized-after-accident-on-hope-chapel-in-lakewood/",
-      "summary": "Three people were hospitalized following an accident in Lakewood this afternoon. The crash occurred around 4:00 PM at the intersection of Hope Chapel Road and Country Club Drive. The victims were transported to Jersey Shore University Medical Center. The accident follows numerous",
-      "source": "The Lakewood Scoop",
-      "published": "2026-12-27T21:23:49+00:00",
-      "image": null
-    },
-    {
-      "title": "Dead EV Batteries Keeping Chaveirim Busy, Sponsors Sought For Another Mobile Charging Unit",
-      "link": "https://thelakewoodscoop.com/news/dead-ev-batteries-keeping-chaveirim-busy-sponsors-sought-for-another-mobile-charging-unit/",
-      "summary": "Chaveirim of Central Jersey is receiving a growing number of calls from drivers of electric vehicles stranded with dead batteries, and the organization is now looking for a sponsor to help add another mobile EV charging unit to its fleet. The demand has been climbing fast. As of ",
-      "source": "The Lakewood Scoop",
-      "published": "2026-12-27T19:30:20+00:00",
-      "image": null
-    },
-    {
-      "title": "Yeshiva of Cherry Hill Invites 8th Graders for Shabbos",
-      "link": "https://thelakewoodscoop.com/news/yeshiva-of-cherry-hill-invites-8th-graders-for-shabbos/",
-      "summary": "Calling all 8th graders! Experience an unforgettable Shabbos at Yeshiva of Cherry Hill filled with inspiring learning, a kumzitz, Melaveh Malkah, sports and more! 📅 January 8–10, 2027 | Parshas Va’eira Reserve your spot today! 🌐 https://ftiyeshiva.org/forms/?form=shabbos",
-      "source": "The Lakewood Scoop",
-      "published": "2026-12-27T19:00:00+00:00",
-      "image": null
     },
     {
       "title": "DOJ says Trump critics are trying to 'judge-shop' to block capital construction projects",
@@ -267,44 +267,12 @@
       "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/11/1200/675/f-35a-jet.png?ve=1&tl=1"
     },
     {
-      "title": "Lakewood Mayor Ray Coles Responds to Your ‘Ask The Mayor’ Questions: Cross & Prospect; Left Turn Onto New Hampshire From Route 70",
-      "link": "https://thelakewoodscoop.com/news/lakewood-mayor-ray-coles-responds-to-your-ask-the-mayor-questions-cross-left-turn-onto-new-hampshire-from-route-70/",
-      "summary": "The following are ‘Ask The Mayor’ questions submitted to TLS, and the Mayor’s responses. Email your questions for the Mayor to AskTheMayor@thelakewoodscoop.com. Question: Dear Mayor, I drive every day, twice a day down the dreaded Cross Street (which itself can use lots of help, ",
-      "source": "The Lakewood Scoop",
-      "published": "2026-12-27T18:06:54+00:00",
-      "image": null
-    },
-    {
       "title": "Trump announces plans to ban money transfers from ‘scammers’ in US to Somalia",
       "link": "https://www.foxnews.com/politics/trump-announces-plans-ban-money-transfers-from-scammers-us-somalia",
       "summary": "President Donald Trump says an executive order will ban remittances from the United States to Somalia, claiming the money transfers fund criminals and terrorists.",
       "source": "Fox News Politics",
       "published": "2026-12-27T17:53:39+00:00",
       "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/04/931/524/donald-trump-wh-april-2026.jpg?ve=1&tl=1"
-    },
-    {
-      "title": "What’s New For New Jersey In 2027: Higher Wages, Higher Tolls and A Lower Gas Tax",
-      "link": "https://thelakewoodscoop.com/news/whats-new-for-new-jersey-in-2027-higher-wages-higher-tolls-and-a-lower-gas-tax/",
-      "summary": "The minimum wage rises to $16.48 and Turnpike and Parkway tolls go up 3%",
-      "source": "The Lakewood Scoop",
-      "published": "2026-12-27T17:05:07+00:00",
-      "image": null
-    },
-    {
-      "title": "Flying Home Monday Or Tuesday? JetBlue, United And Delta Waive Fare Differences Ahead Of Nor’easter",
-      "link": "https://thelakewoodscoop.com/news/flying-home-monday-or-tuesday-jetblue-united-and-delta-waive-fare-differences-ahead-of-noreaster/",
-      "summary": "Lakewood travelers flying home through Newark or New York on Monday or Tuesday may want to check their tickets now. With a nor’easter on the way, JetBlue, United and Delta are letting many passengers switch flights without paying the fare difference. JetBlue Flights on Monday, De",
-      "source": "The Lakewood Scoop",
-      "published": "2026-12-27T16:54:26+00:00",
-      "image": null
-    },
-    {
-      "title": "An Unforgettable Shabbos Nachamu at Camp Chaburah.",
-      "link": "https://thelakewoodscoop.com/news/an-unforgettable-shabbos-nachamu-at-camp-chaburah/",
-      "summary": "Download video The singing, the dancing, the incredible ruach, and the unmistakable feeling of achdus. Shabbos Nachamu 2026 at Camp Chaburah was an experience the boys won’t soon forget. Known for combining serious learning with serious fun, Camp Chaburah brings the excitement an",
-      "source": "The Lakewood Scoop",
-      "published": "2026-12-27T16:30:00+00:00",
-      "image": null
     },
     {
       "title": "Christmas uproar exposes clash between Maldives' religious rules and tourism economy",
@@ -315,28 +283,12 @@
       "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/tourists-maafushi-island-maldives.jpg?ve=1&tl=1"
     },
     {
-      "title": "Submitted Dashcam Video: Who Was At Fault?",
-      "link": "https://thelakewoodscoop.com/news/submitted-dashcam-video-who-was-at-fault/",
-      "summary": "A dashcam captured a collision between a minivan and a sedan Motzei Shabbos at the intersection of East County Line Road and Twin Oaks Drive in Lakewood. No serious injuries were reported. Who was at fault?",
-      "source": "The Lakewood Scoop",
-      "published": "2026-12-27T16:06:07+00:00",
-      "image": null
-    },
-    {
       "title": "California spends billions on 'shadow welfare' for illegal immigrants. Can Trump rein it in?",
       "link": "https://www.foxnews.com/politics/california-spends-billions-shadow-welfare-illegal-immigrants-can-trump-rein-it-in",
       "summary": "California Sen. Roger Niello says Medi-Cal for illegal immigrants costs about $11 billion, far above forecasts, as Trump weighs federal leverage.",
       "source": "Fox News Politics",
       "published": "2026-12-27T16:00:55+00:00",
       "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/01/1200/675/ice-la-protest.png?ve=1&tl=1"
-    },
-    {
-      "title": "Go Solar Save Big",
-      "link": "https://thelakewoodscoop.com/news/go-solar-save-big/",
-      "summary": "Powermont Solar.It’s as easy as sending us your address.Hit the link to see how much you can save!https://wa.me/19175645775?text=Hi,+my+address+is—+Can+you+pls+send+me+a+quote+(tlsarticle)https://powermontsolar.com/Servicing NY and NJ",
-      "source": "The Lakewood Scoop",
-      "published": "2026-12-27T15:00:00+00:00",
-      "image": null
     },
     {
       "title": "Russian soldier who defected to Ukraine reveals why Putin's troops keep fighting despite heavy casualties",
@@ -377,78 +329,6 @@
       "source": "Fox News Politics",
       "published": "2026-12-27T00:30:55+00:00",
       "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/cordell-cleare-1851-seventh-ave-harlem-apartment.jpg?ve=1&tl=1"
-    },
-    {
-      "title": "Democrat warns war with Cuba would be 'illegal and unconstitutional' as US pressure mounts",
-      "link": "https://www.foxnews.com/politics/democrat-warns-war-cuba-illegal-unconstitutional-us-pressure-mounts",
-      "summary": "Rep. Robert Garcia, D-Calif., claims Cuba \"poses no immediate threat\" to the United States after a U.S. Navy warship was spotted off the coast of Cuba Christmas Eve.",
-      "source": "Fox News Politics",
-      "published": "2026-12-26T23:27:44+00:00",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/split-of-robert-garcia-and-a-cuban-flag.jpg?ve=1&tl=1"
-    },
-    {
-      "title": "Ex-LA mayor Karen Bass under the microscope as California expands AT&T investigation",
-      "link": "https://www.foxnews.com/politics/ex-la-mayor-karen-bass-microscope-california-expands-att-investigation",
-      "summary": "The California Fair Political Practices Commission expanded its Karen Bass probe over AT&T payments made 22 days before the council doubled the contract.",
-      "source": "Fox News Politics",
-      "published": "2026-12-26T19:36:39+00:00",
-      "image": null
-    },
-    {
-      "title": "Millions faced retirement fund nightmare after cyber incident; expert shares 7 ways to protect your savings",
-      "link": "https://www.foxnews.com/politics/millions-faced-retirement-fund-nightmare-cyber-incident-expert-shares-7-ways-protect-savings",
-      "summary": "Principal Financial customers can log in again after its outage, but passkeys, two-factor authentication and strong passwords can help protect a 401(k).",
-      "source": "Fox News Politics",
-      "published": "2026-12-26T19:00:07+00:00",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/1200/675/retiree-data-protection-002.jpg?ve=1&tl=1"
-    },
-    {
-      "title": "Trump's intel chief backs feds' plan to ensure New York City subway safety",
-      "link": "https://www.foxnews.com/politics/trumps-intel-chief-backs-feds-plan-ensure-new-york-city-subway-safety",
-      "summary": "DNI Jay Clayton says the federal government will step in if New York City officials can't deliver subway safety after chef Jacky Liang's fatal beating.",
-      "source": "Fox News Politics",
-      "published": "2026-12-26T17:44:10+00:00",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/jay-clayton-dni.jpg?ve=1&tl=1"
-    },
-    {
-      "title": "From federal raids to fiery hearings: 6 moments that defined Capitol Hill in 2026",
-      "link": "https://www.foxnews.com/politics/from-federal-raids-fiery-hearings-6-moments-defined-capitol-hill-2026",
-      "summary": "Treasury Secretary Scott Bessent fired back at Maxine Waters' \"Can you shut him up?\" demand during a fiery House Financial Services Committee hearing.",
-      "source": "Fox News Politics",
-      "published": "2026-12-26T16:00:31+00:00",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/captiol-building-money-.png?ve=1&tl=1"
-    },
-    {
-      "title": "Spencer Pratt calls out Mamdani over Christmas Day message: ‘Cheap socialist points’",
-      "link": "https://www.foxnews.com/politics/spencer-pratt-calls-out-mamdanis-christmas-day-message-cheap-socialist-points",
-      "summary": "Spencer Pratt accused NYC Mayor Zohran Mamdani of hijacking Christmas to score cheap socialist points, and the mayor's office stayed silent on the clash.",
-      "source": "Fox News Politics",
-      "published": "2026-12-26T15:50:20+00:00",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/spencer-pratt-amfest-1.jpg?ve=1&tl=1"
-    },
-    {
-      "title": "Cuba's regime is 'shaky' and 'losing its footing,' UN Ambassador Mike Waltz says",
-      "link": "https://www.foxnews.com/politics/cuba-regime-shaky-losing-footing-un-ambassador-mike-waltz-says",
-      "summary": "Mike Waltz claims the Cuban regime is \"shaky\" and more isolated than ever after a U.S. Navy warship was spotted off Cuba on Christmas Eve amid tensions.",
-      "source": "Fox News Politics",
-      "published": "2026-12-26T15:25:28+00:00",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/miguel-diaz-canel-bay-of-pigs-anniversary.jpg?ve=1&tl=1"
-    },
-    {
-      "title": "Japanese wallet theft, voting rights and gun bans: Justice Jackson's year of Supreme Court showdowns",
-      "link": "https://www.foxnews.com/politics/japanese-wallet-theft-voting-rights-gun-bans-justice-jacksons-year-supreme-court-showdowns",
-      "summary": "Supreme Court Justice Ketanji Brown Jackson's Japan wallet analogy in the birthright citizenship case drew fire from John Sauer over jurisdiction.",
-      "source": "Fox News Politics",
-      "published": "2026-12-26T13:00:05+00:00",
-      "image": null
-    },
-    {
-      "title": "Snake bites, DJ gigs and toddler trouble: The Trump administration's wildest viral moments of 2026",
-      "link": "https://www.foxnews.com/politics/snake-bites-dj-gigs-toddler-trouble-trump-administrations-wildest-viral-moments-2026",
-      "summary": "Marco Rubio memes show him in the Oval Office in doctored photos, capping a year of viral Trump administration moments that hijacked the internet.",
-      "source": "Fox News Politics",
-      "published": "2026-12-26T11:00:07+00:00",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/05/1200/675/president-trump-teaching-students-dance-move.jpg?ve=1&tl=1"
     },
     {
       "title": "Beirut replaces burned Christmas tree as Hezbollah pauses protests over disarmament standoff",
